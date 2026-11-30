@@ -13,4 +13,4 @@
 - [ ] Implosion:
 - [ ] Implosion:
 - [x] Ult: Bone Storm
-- [ ] Ult:
+- [x] Ult: Bone Citadel
