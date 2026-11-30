@@ -1,4 +1,4 @@
-# Ostia
+# Ostea
 
 ## TODO
 
@@ -10,7 +10,7 @@
 - [x] Bone Bomb: Bone Shrapnel Burst
 - [ ] Bone Shrapnel:
 - [ ] Bone Shrapnel:
-- [ ] Implosion:
-- [ ] Implosion:
+- [x] Implosion: Deep Fracture
+- [ ] Implosion: Fracture Contagion
 - [x] Ult: Bone Storm
 - [x] Ult: Bone Citadel
