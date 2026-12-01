@@ -6,11 +6,11 @@
 - [x] Spinning Axe: Titan's Axe
 - [x] Bone Armor:
 - [x] Bone Armor: Regenerative ???
-- [ ] Bone Bomb:
+- [x] Bone Bomb: Marrow Supply
 - [x] Bone Bomb: Bone Shrapnel Burst
 - [x] Bone Shrapnel: Piercing Splinters
-- [ ] Bone Shrapnel: Focused Shrapnel
+- [x] Bone Shrapnel: Focused Shrapnel
 - [x] Implosion: Deep Fracture
-- [ ] Implosion: Fracture Contagion
+- [x] Implosion: Fracture Contagion
 - [x] Ult: Bone Storm
 - [x] Ult: Bone Citadel
