@@ -12,3 +12,8 @@
 - [ ] Water
 
 ## Elite 4
+
+- [ ] Grass
+- [ ] Ghost
+- [ ] Ice
+- [ ] Dragon
