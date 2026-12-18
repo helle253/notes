@@ -1,5 +1,7 @@
 # gym-list-template
 
+## Gyms
+
 - [ ] Electric
 - [ ] Fighting
 - [ ] Fire
@@ -8,3 +10,5 @@
 - [ ] Psychic
 - [ ] Rock
 - [ ] Water
+
+## Elite 4

@@ -5,7 +5,7 @@
 - [x] Electric
 - [ ] Fighting
 - [x] Fire
-- [ ] Flying
+- [x] Flying
 - [x] Normal
 - [x] Psychic
 - [x] Rock
