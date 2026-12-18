@@ -13,7 +13,7 @@
 
 ## Elite 4
 
-- [ ] Grass
-- [ ] Ghost
-- [ ] Ice
 - [ ] Dragon
+- [ ] Ghost
+- [ ] Grass
+- [ ] Ice
