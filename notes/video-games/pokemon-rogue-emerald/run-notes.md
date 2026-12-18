@@ -1,4 +1,6 @@
-# gym-list
+# run-notes
+
+## Gym List
 
 - [x] Electric
 - [ ] Fighting
