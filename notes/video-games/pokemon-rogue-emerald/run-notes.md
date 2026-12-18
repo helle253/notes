@@ -7,6 +7,6 @@
 - [x] Fire
 - [ ] Flying
 - [x] Normal
-- [ ] Psychic
+- [x] Psychic
 - [x] Rock
 - [x] Water
